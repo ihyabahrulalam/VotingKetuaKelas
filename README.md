@@ -219,25 +219,7 @@ Tabel ini berisi skenario pengujian dan hasil yang diharapkan. Hasil aktual perl
 VotingKetuaKelas/
 ├── VotingKetuaKelas.sol
 ├── README.md
-└── screenshots/
-    └── README.txt
 ```
-
-Folder `screenshots/` disediakan untuk menyimpan bukti pengujian. Contoh dokumentasi yang dapat ditambahkan:
-
-```text
-screenshots/
-├── 01-compile-berhasil.png
-├── 02-deploy-kontrak.png
-├── 03-kandidat-terdaftar.png
-├── 04-voting-dibuka.png
-├── 05-transaksi-pemilihan.png
-├── 06-hasil-voting.png
-├── 07-uji-suara-ganda-ditolak.png
-└── 08-voting-ditutup.png
-```
-
-Nama file tersebut merupakan rekomendasi penamaan. Ganti atau lengkapi dengan screenshot hasil pengujian yang benar-benar dilakukan sebelum repository dipublikasikan.
 
 ## Status Proyek
 
