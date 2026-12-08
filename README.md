@@ -4,8 +4,6 @@
 
 Proyek ini merupakan simulasi sistem pemilihan ketua kelas berbasis blockchain. Smart contract memungkinkan pemilik kontrak mendaftarkan kandidat, membuka dan menutup pemungutan suara, serta mencatat suara dari alamat wallet pemilih. Setiap alamat wallet hanya dapat memberikan satu suara dalam satu kali pemilihan pada deployment kontrak yang sama.
 
-> **Catatan penggunaan:** Proyek ini dibuat untuk pembelajaran dan demonstrasi menggunakan Remix VM. Remix VM merupakan lingkungan simulasi lokal, bukan jaringan produksi Ethereum. Sistem ini belum menyediakan aplikasi web terpisah dan interaksi dilakukan melalui panel Remix IDE.
-
 ## Anggota Kelompok
 
 | No | Nama | NIM |
