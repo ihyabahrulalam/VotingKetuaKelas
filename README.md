@@ -6,12 +6,14 @@ Proyek ini merupakan simulasi sistem pemilihan ketua kelas berbasis blockchain. 
 
 > **Catatan penggunaan:** Proyek ini dibuat untuk pembelajaran dan demonstrasi menggunakan Remix VM. Remix VM merupakan lingkungan simulasi lokal, bukan jaringan produksi Ethereum. Sistem ini belum menyediakan aplikasi web terpisah dan interaksi dilakukan melalui panel Remix IDE.
 
-## Identitas Penyusun
+## Anggota Kelompok
 
 | Keterangan | Data |
 |---|---|
-| Nama | Isi nama penyusun |
-| NIM | Isi NIM penyusun |
+| Nama | Ihya Bahrul Alam |
+| NIM | 6623600078 |
+| Nama | Dwi Ramadhani Prasetyo |
+| NIM | 6623600079 |
 | Proyek | Voting Ketua Kelas Berbasis Blockchain |
 
 ## Latar Belakang
