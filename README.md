@@ -8,13 +8,10 @@ Proyek ini merupakan simulasi sistem pemilihan ketua kelas berbasis blockchain. 
 
 ## Anggota Kelompok
 
-| Keterangan | Data |
-|---|---|
-| Nama | Ihya Bahrul Alam |
-| NIM | 6623600078 |
-| Nama | Dwi Ramadhani Prasetyo |
-| NIM | 6623600079 |
-| Proyek | Voting Ketua Kelas Berbasis Blockchain |
+| No | Nama | NIM |
+|---|---|---|
+| 1 | Ihya Bahrul Alam | 6623600078 |
+| 2 | Dwi Ramadhani Prasetyo | 6623600079 |
 
 ## Latar Belakang
 
