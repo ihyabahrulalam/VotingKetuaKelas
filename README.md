@@ -10,6 +10,8 @@ Proyek ini merupakan simulasi sistem pemilihan ketua kelas berbasis blockchain. 
 |---|---|---|
 | 1 | Ihya Bahrul Alam | 6623600078 |
 | 2 | Dwi Ramadhani Prasetyo | 6623600079 |
+| 3 | M.Azfa Al Faruq | 6623600067 |
+
 
 ## Latar Belakang
 
